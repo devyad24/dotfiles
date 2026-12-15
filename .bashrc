@@ -18,7 +18,6 @@ if command -v pyenv 1>/dev/null 2>&1; then
     eval "$(pyenv init - bash)"
 fi
 
-. "$HOME/.local/bin/env"
 export PATH="/home/dev/.duckdb/cli/latest":$PATH
 
 # add Pulumi to the PATH
@@ -26,3 +25,4 @@ export PATH=$PATH:/home/dev/.pulumi/bin
 source /usr/share/nvm/init-nvm.sh
 
 alias dotfiles='/usr/bin/git --git-dir="$HOME/.dotfiles/" --work-tree="$HOME"'
+export PATH=$PATH:/home/dev/go/bin/hello

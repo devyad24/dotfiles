@@ -91,3 +91,7 @@ URxvt.urlButton: 1
 dzen2.font:       -*-fixed-*-*-*-*-*-*-*-*-*-*-*-*
 dzen2.foreground: #22EE11
 dzen2.background: black
+!!urxvt*transparent: true
+!!urxvt*shading: 30
+
+URxvt.secondaryScroll: False
