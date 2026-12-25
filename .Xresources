@@ -39,15 +39,15 @@
 
 
 URxvt.font: \
-            xft:FiraCode Nerd Font:style=Normal:antialias=true:size=10:minspace=False, \
-            xft:FiraCode Nerd Font:style=Regular:antialias=true:size=10:minspace=False
+            xft:FiraCode Nerd Font:style=Normal:antialias=true:size=14:minspace=False, \
+            xft:FiraCode Nerd Font:style=Regular:antialias=true:size=14:minspace=False
 URxvt.boldFont: \
-            xft:FiraCode Nerd Font:style=Bold:antialias=true:size=10:minspace=False, \
-            xft:FiraCode Nerd Font:style=Bold:antialias=true:size=10:minspace=False
+            xft:FiraCode Nerd Font:style=Bold:antialias=true:size=14:minspace=False, \
+            xft:FiraCode Nerd Font:style=Bold:antialias=true:size=14:minspace=False
 
-URxvt.italicFont: xft:FiraCode Nerd Font:style=Italic:size=10
+URxvt.italicFont: xft:FiraCode Nerd Font:style=Italic:size=14
 
-URxvt.boldItalicFont: xft:FiraCode Nerd Font:style=Bold Italic:size=10
+URxvt.boldItalicFont: xft:FiraCode Nerd Font:style=Bold Italic:size=14
 
 URxvt.letterSpace: 0 
 URxvt.lineSpace: 0
